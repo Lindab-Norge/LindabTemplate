@@ -1,0 +1,5 @@
+[api]
+enabled = true
+
+[functions.scrape-projects]
+verify_jwt = false
